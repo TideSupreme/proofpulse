@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProofPulse Pitch Deck</title>
+  <style>
+    :root { --brand:#083D35; --accent:#F5B84B; --mint:#D8FFF1; --ink:#141414; --paper:#F7F3EA; --muted:#61706A; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:#111; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); }
+    .slide { width:1280px; height:720px; margin:24px auto; padding:56px; background:linear-gradient(135deg,var(--paper),#E7F7F0); border-radius:28px; overflow:hidden; position:relative; box-shadow:0 30px 90px rgba(0,0,0,.35); }
+    .dark { background:radial-gradient(circle at 75% 20%, #17695E, var(--brand)); color:white; }
+    .eyebrow { display:inline-flex; background:var(--mint); color:var(--brand); border-radius:999px; padding:8px 13px; font-weight:900; font-size:14px; text-transform:uppercase; letter-spacing:.05em; }
+    h1 { font-size:64px; line-height:.95; letter-spacing:-.06em; margin:20px 0 18px; max-width:850px; }
+    h2 { font-size:40px; line-height:1.05; letter-spacing:-.05em; margin:12px 0; }
+    p { color:var(--muted); font-size:22px; line-height:1.45; max-width:760px; }
+    .dark p { color:#D8E6DF; }
+    .logo { display:flex; gap:14px; align-items:center; font-weight:900; }
+    .mark { width:54px; height:54px; border-radius:18px; display:grid; place-items:center; background:var(--brand); color:var(--accent); box-shadow:0 16px 36px rgba(8,61,53,.25); }
+    .dark .mark { background:white; color:var(--brand); }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:34px; }
+    .card { background:white; border:1px solid rgba(20,20,20,.08); border-radius:24px; padding:24px; box-shadow:0 16px 42px rgba(20,20,20,.08); }
+    .card b { color:var(--brand); font-size:30px; display:block; margin-bottom:8px; }
+    .screen { background:white; border-radius:26px; padding:22px; box-shadow:0 22px 70px rgba(8,61,53,.22); border:1px solid rgba(20,20,20,.08); }
+    .top { display:flex; align-items:center; gap:8px; margin-bottom:18px; color:var(--muted); font-weight:800; }
+    .dot { width:11px; height:11px; border-radius:99px; background:var(--accent); }
+    .app-card { background:var(--brand); color:white; border-radius:22px; padding:24px; margin-top:14px; }
+    .button { display:inline-flex; margin-top:18px; border-radius:16px; padding:14px 20px; background:var(--brand); color:white; font-weight:900; }
+    .flow { display:flex; gap:14px; align-items:center; margin-top:34px; }
+    .step { flex:1; background:white; border-radius:22px; padding:22px; min-height:145px; }
+    .arrow { color:var(--brand); font-size:34px; font-weight:900; }
+    .kpi { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px; }
+    .kpi div { background:white; color:var(--brand); border-radius:18px; padding:18px; }
+  </style>
+</head>
+<body>
+  <section class="slide dark">
+    <div class="logo"><span class="mark">PP</span><span>ProofPulse</span></div>
+    <h1>Count humans, not cookies.</h1>
+    <p>Anonymous Tide-backed receipts let advertisers verify impressions and conversions without trusting the ad network or surveilling viewers.</p>
+    <span class="button">Advertise without surveillance</span>
+  </section>
+
+  <section class="slide">
+    <span class="eyebrow">The broken market</span>
+    <h1>The ad network is both casino and auditor.</h1>
+    <div class="cards">
+      <div class="card"><b>Bots</b>Fake impressions and click farms look like reach.</div>
+      <div class="card"><b>Self-attribution</b>The platform selling traffic also grades conversion lift.</div>
+      <div class="card"><b>Tracking</b>Privacy loss became the tax for measurement.</div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <span class="eyebrow">Built screen: login cover</span>
+    <div class="grid">
+      <div>
+        <h2>ProofPulse opens with the verb.</h2>
+        <p>The first screen is no scaffold: it sells the product, shows the anonymous receipt model, and routes into Tide.</p>
+      </div>
+      <div class="screen">
+        <div class="top"><span class="mark" style="width:36px;height:36px;border-radius:12px">PP</span> ProofPulse</div>
+        <span class="eyebrow">Tide-backed ad receipts</span>
+        <h2>Count humans, not cookies.</h2>
+        <p>Verify one-time impressions and conversions from real eligible viewers.</p>
+        <span class="button">Continue with Tide</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <span class="eyebrow">Built screen: receipt mint</span>
+    <div class="grid">
+      <div class="screen">
+        <div class="top"><span class="dot"></span><span class="dot"></span><span class="dot"></span> Human Receipt Mint</div>
+        <div class="app-card">
+          <b>Public impressions: 1</b>
+          <p style="color:#D8FFF1;font-size:18px">Receipt accepted: count increased by one without revealing the viewer.</p>
+        </div>
+        <div class="kpi"><div><b>1</b><br/>campaign</div><div><b>1/viewer</b><br/>rule</div><div><b>sealed</b><br/>payload</div></div>
+      </div>
+      <div>
+        <h2>The core flow visibly changes state.</h2>
+        <p>The runner fills the form, submits, sees the public count increase, and sees the private receipt preview decrypted only after Tide sealing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide dark">
+    <span class="eyebrow">Tide edge</span>
+    <h1>Identity for uniqueness. Encryption for privacy. Verification for trust.</h1>
+    <div class="flow">
+      <div class="step"><b>PRISM login</b><br/>Real eligible viewer, no password hash in ad tech.</div><div class="arrow">→</div>
+      <div class="step"><b>Token verifier</b><br/>Publisher JSON is rejected unless Tide signed it.</div><div class="arrow">→</div>
+      <div class="step"><b>doEncrypt</b><br/>Private receipt evidence is ciphertext, not a dossier.</div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <span class="eyebrow">Market</span>
+    <h1>Every privacy-constrained advertiser needs accountable spend.</h1>
+    <p>Retail media networks, performance marketers, and regulators all need independent measurement as cookies disappear and bot traffic gets cheaper.</p>
+    <div class="cards"><div class="card"><b>Buyers</b>Pay for verified humans.</div><div class="card"><b>Publishers</b>Prove quality without exposing users.</div><div class="card"><b>Regulators</b>Audit counts without identity databases.</div></div>
+  </section>
+
+  <section class="slide dark">
+    <span class="eyebrow">The ask</span>
+    <h1>Fund the audit layer ad tech could never honestly build.</h1>
+    <p>ProofPulse removes the trusted ad operator and replaces it with Tide-backed proof: one eligible human, one receipt, one count.</p>
+  </section>
+</body>
+</html>

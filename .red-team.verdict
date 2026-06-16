@@ -1,0 +1,1 @@
+Demo-grade TideCloak integration with server-side verification present, but production posture is weak due to disabled DPoP, broad/client-heavy authorization, plaintext E2EE previews, permissive CSP, and unsafe bootstrap defaults.

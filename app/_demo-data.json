@@ -1,0 +1,14 @@
+{
+  "campaignName": "Honest Coffee Launch",
+  "campaignId": "CMP-HONEST-COFFEE",
+  "targetAudience": "Privacy-safe coffee buyers in New York",
+  "spendCap": "$48,000",
+  "successMetric": "Verified store purchases within seven days of one human impression",
+  "placement": "Homepage hero slot",
+  "inventorySource": "Publisher Exchange A",
+  "attentionNote": "Viewer kept the ad in view for 8 seconds and clicked no tracking pixels.",
+  "impressionReceiptId": "Use the receipt minted on the previous screen",
+  "orderReference": "ORDER-7781-COFFEE",
+  "orderValue": "$42.80",
+  "auditorName": "Mira from Northstar Brands"
+}

@@ -1,0 +1,1 @@
+Highest severity: T-05 DPoP is explicitly disabled while the app sends Bearer tokens, leaving stolen access tokens replayable until expiry.
